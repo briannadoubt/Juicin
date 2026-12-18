@@ -24,4 +24,4 @@ jobs:
           persist-credentials: false
       - run: |
           xcodebuild -version
-          xcodebuild -project "Juicin.xcodeproj" -target "Juicin" -configuration Debug -sdk iphonesimulator CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+          xcodebuild -project "Juicin.xcodeproj" -scheme "Juicin" -configuration Debug -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
